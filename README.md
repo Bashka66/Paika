@@ -11,12 +11,12 @@ Spielbar ist Kapitel 1. Windows 10 oder neuer. Sprache im Menü: Deutsch oder Ru
 Beim ersten Mal lädt es das ganze Spiel, danach nur noch neue Versionen. Immer über diese Datei starten, dann bist du auf dem neuesten Stand.
 Meckert Windows, dass es den Herausgeber nicht kennt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 
-## Как запустить
+## Как установить
 
-1. Скачай [Paika_Start.zip](https://github.com/Bashka66/Paika/raw/main/Paika_Start.zip) и распакуй в пустую папку
-2. Запусти Paika_Start.cmd двойным щелчком
+1. Скачай [Paika_RU.zip](https://github.com/Bashka66/Paika/raw/main/Paika_RU.zip) и распакуй
+2. Запусти «Установка Пайки.exe» и жми «Далее»
 
-В первый раз скачается вся игра, потом только обновления. Всегда запускай через этот файл.
+Установщик скачает игру и сделает ярлык на рабочем столе. Запускай её всегда ярлыком, обновления скачаются сами.
 Если Windows ругается на неизвестного издателя: «Подробнее», потом «Выполнить в любом случае».
 
 RELAISPUNKT

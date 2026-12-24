@@ -1,3 +1,4 @@
-spiel=0.21.1
+spiel=0.21.2
 programm=1
 launcher=1
+launcher_ru=1
