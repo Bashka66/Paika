@@ -1,4 +1,4 @@
-spiel=0.25
+spiel=0.26
 programm=1
 launcher=1
 launcher_ru=1
