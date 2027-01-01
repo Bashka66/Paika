@@ -1,4 +1,10 @@
-spiel=0.43
+spiel=0.44
 programm=2
-launcher=1
-launcher_ru=1
+launcher=2
+launcher_ru=2
+starter=1
+starter_sha=4791c3e16ff5c0d9ac838e356cf81ac23cd65c394ae7b4a6685bc895a8094a47
+spiel_sha=fe2a4fb01a52ce8d303bc72dd90e3091ae6c52400f45129214eed2d42e8c664e
+programm_sha=8906af59e0a48e4e923463df651f0d06d43d2e757ef1474062c773b31bc16399
+spiel_mb=104
+programm_mb=94

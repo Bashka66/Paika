@@ -1,0 +1,21 @@
+[de]
+0.44: Launcher, Installer, Englisch
+Ein richtiger Launcher, mit Musik und dieser Zeitung hier. Updates lädt er selbst.
+Ein Installer in drei Sprachen. Deinstallieren geht auch, wir sind nicht böse.
+Alle Texte gibt es jetzt auch auf Englisch. Gesprochen wird weiter Russisch.
+Auf Russisch liefen die Leute falsch und manche Geräusche fehlten. Jetzt nicht mehr.
+Die Karte zeigt keine Höhen mehr, und die Berge stehen nicht mehr im Kreis.
+[ru]
+0.44: лаунчер, установщик, английский
+Настоящий лаунчер, с музыкой и вот этой газетой. Обновления качает сам.
+Установщик на трёх языках. Удалить тоже можно, мы не обидимся.
+Все тексты теперь есть и на английском. Говорят по-прежнему по-русски.
+В русской версии люди ходили криво и пропадали звуки. Починили.
+На карте больше нет высот, а горы не стоят кругом.
+[en]
+0.44: launcher, installer, English
+A proper launcher, with music and this newspaper. It fetches updates by itself.
+An installer in three languages. You can uninstall too, no hard feelings.
+All texts are now in English too. The voices stay Russian.
+In the Russian version people walked wrong and some sounds were missing. Fixed.
+The map shows no heights any more, and the mountains don't stand in a circle.

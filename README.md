@@ -1,22 +1,34 @@
 # Paika (ПАЙКА)
 
-Du kommst aus dem Krieg heim nach Tschornaja Balka, und keiner will Rosa gekannt haben.
-Spielbar ist Kapitel 1. Windows 10 oder neuer. Sprache im Menü: Deutsch oder Russisch.
+**[Paika_Setup.exe](https://github.com/Bashka66/Paika/raw/main/Paika_Setup.exe)** (Windows 10+, 7 MB)
 
-## So geht's
+## Deutsch
 
-1. [Paika_Start.zip](https://github.com/Bashka66/Paika/raw/main/Paika_Start.zip) herunterladen und in einen leeren Ordner entpacken
-2. Paika_Start.cmd doppelklicken
+Du kommst aus dem Krieg heim nach Tschornaja Balka, und keiner will Rosa gekannt haben. Spielbar ist Kapitel 1.
 
-Beim ersten Mal lädt es das ganze Spiel, danach nur noch neue Versionen. Immer über diese Datei starten, dann bist du auf dem neuesten Stand.
+1. [Paika_Setup.exe](https://github.com/Bashka66/Paika/raw/main/Paika_Setup.exe) laden und doppelklicken
+2. Der Launcher lädt das Spiel, rund 200 MB, und hält es danach aktuell
+
 Meckert Windows, dass es den Herausgeber nicht kennt: „Weitere Informationen“, dann „Trotzdem ausführen“.
+Wer schon eine ältere Version mit Paika_Start.cmd hat, startet einfach weiter damit. Sie holt sich den Launcher selbst.
 
-## Как установить
+## Русский
 
-1. Скачай [Paika_RU.zip](https://github.com/Bashka66/Paika/raw/main/Paika_RU.zip) и распакуй
-2. Запусти «Установка Пайки.exe» и жми «Далее»
+Ты возвращаешься с войны в Чёрную Балку, и никто не признаётся, что знал Розу. Готова первая глава.
 
-Установщик скачает игру и сделает ярлык на рабочем столе. Запускай её всегда ярлыком, обновления скачаются сами.
+1. Скачай [Paika_Setup.exe](https://github.com/Bashka66/Paika/raw/main/Paika_Setup.exe) и запусти
+2. Лаунчер скачает игру, около 200 МБ, и дальше будет обновлять её сам
+
 Если Windows ругается на неизвестного издателя: «Подробнее», потом «Выполнить в любом случае».
+Если игра уже стоит, запускай её как раньше. Лаунчер скачается сам.
+
+## English
+
+You come home from the war to Chornaya Balka, and nobody admits to having known Rosa. Chapter 1 is playable. Texts in English, voices in Russian.
+
+1. Download [Paika_Setup.exe](https://github.com/Bashka66/Paika/raw/main/Paika_Setup.exe) and run it
+2. The launcher downloads the game, about 200 MB, and keeps it up to date
+
+If Windows doesn't know the publisher: “More info”, then “Run anyway”.
 
 RELAISPUNKT
