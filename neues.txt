@@ -1,24 +1,21 @@
 [de]
-0.46: Die Halde ist zu
-In die Abraumhalde bei Schacht 7 kann keiner mehr hineinlaufen. Drinnen war sowieso nichts.
-Die Stadt sieht seit 0.45 schlechter aus, mit Absicht. Überall hängen jetzt Kabel, Wäsche, Antennen und Eiszapfen.
-In den Senken steht Kohlerauch, und über Schacht 7 glimmt der Himmel rot.
-Flaschen, Kisten, Fenster und dünnes Eis gehen kaputt. Ersetzen tut das keiner.
-Die Straßen haben richtige Schlaglöcher. Im Auto merkst du sie.
-Die Lenkräder haben jetzt die Größe von Lenkrädern.
+0.47: Das Geld ist gezählt
+Es gibt jetzt genau 60000 Marken. Wenn du eine hast, hat sie ein anderer nicht.
+Preise hängen davon ab, was in der Stadt noch da ist. Ljuda hat den Aushang.
+15 Läden: Haushaltswaren, Apotheke, An- und Verkauf, Lebensmittel. Brot hat nur Ljuda.
+Waffen und Patronen gibt es nur noch bei Tamer und Piston. Wenige, und nicht für jeden.
+Händler und Viertel merken sich, was du tust. Das Gute auch, aber langsamer.
 [ru]
-0.46: отвал закрыт
-В отвал у Шахты 7 больше не зайти. Внутри всё равно ничего не было.
-С версии 0.45 город выглядит хуже, так и задумано. Везде теперь провода, бельё, антенны и сосульки.
-В низинах стоит угольный дым, а над Шахтой 7 небо тлеет красным.
-Бутылки, ящики, окна и тонкий лёд бьются. Новых никто не вставит.
-На дорогах настоящие ямы. В машине ты их почувствуешь.
-Рули теперь размером с рули.
+0.47: деньги посчитаны
+Марок теперь ровно 60000. Если одна у тебя, значит, у другого её нет.
+Цены зависят от того, что в городе ещё осталось. Листок висит у Люды.
+15 магазинов: хозтовары, аптека, купля-продажа, продукты. Хлеб только у Люды.
+Оружие и патроны остались только у Тамера и Пистона. Мало, и не для каждого.
+Торговцы и районы помнят, что ты делаешь. Хорошее тоже, но медленнее.
 [en]
-0.46: the spoil heap is closed
-Nobody can walk into the heap at Pit 7 any more. There was nothing in there anyway.
-Since 0.45 the town looks worse, on purpose. Wires, washing, aerials and icicles hang everywhere now.
-Coal smoke sits in the hollows, and the sky over Pit 7 glows red.
-Bottles, crates, windows and thin ice break. Nobody replaces them.
-The roads have real potholes. You will feel them in a car.
-Steering wheels are now the size of steering wheels.
+0.47: the money has been counted
+There are now exactly 60000 marks. If you have one, somebody else doesn't.
+Prices depend on what is left in town. Lyuda has the list.
+15 shops: hardware, pharmacy, second-hand, food. Only Lyuda has bread.
+Weapons and cartridges are only sold by Tamer and Piston now. Few, and not to everyone.
+Traders and districts remember what you do. The good things too, just slower.
