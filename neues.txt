@@ -1,21 +1,21 @@
 [de]
-0.44: Launcher, Installer, Englisch
-Ein richtiger Launcher, mit Musik und dieser Zeitung hier. Updates lädt er selbst.
-Ein Installer in drei Sprachen. Deinstallieren geht auch, wir sind nicht böse.
-Alle Texte gibt es jetzt auch auf Englisch. Gesprochen wird weiter Russisch.
-Auf Russisch liefen die Leute falsch und manche Geräusche fehlten. Jetzt nicht mehr.
-Die Karte zeigt keine Höhen mehr, und die Berge stehen nicht mehr im Kreis.
+0.45: Die Stadt sieht schlechter aus
+Das ist Absicht. Überall hängen jetzt Kabel, Wäsche, Antennen und Eiszapfen.
+In den Senken steht Kohlerauch, und über Schacht 7 glimmt der Himmel rot.
+Flaschen, Kisten, Fenster und dünnes Eis gehen kaputt. Ersetzen tut das keiner.
+Die Straßen haben richtige Schlaglöcher. Im Auto merkst du sie.
+Die Lenkräder haben jetzt die Größe von Lenkrädern.
 [ru]
-0.44: лаунчер, установщик, английский
-Настоящий лаунчер, с музыкой и вот этой газетой. Обновления качает сам.
-Установщик на трёх языках. Удалить тоже можно, мы не обидимся.
-Все тексты теперь есть и на английском. Говорят по-прежнему по-русски.
-В русской версии люди ходили криво и пропадали звуки. Починили.
-На карте больше нет высот, а горы не стоят кругом.
+0.45: город стал выглядеть хуже
+Так и задумано. Везде теперь провода, бельё, антенны и сосульки.
+В низинах стоит угольный дым, а над Шахтой 7 небо тлеет красным.
+Бутылки, ящики, окна и тонкий лёд бьются. Новых никто не вставит.
+На дорогах настоящие ямы. В машине ты их почувствуешь.
+Рули теперь размером с рули.
 [en]
-0.44: launcher, installer, English
-A proper launcher, with music and this newspaper. It fetches updates by itself.
-An installer in three languages. You can uninstall too, no hard feelings.
-All texts are now in English too. The voices stay Russian.
-In the Russian version people walked wrong and some sounds were missing. Fixed.
-The map shows no heights any more, and the mountains don't stand in a circle.
+0.45: the town looks worse
+That's on purpose. Wires, washing, aerials and icicles hang everywhere now.
+Coal smoke sits in the hollows, and the sky over Pit 7 glows red.
+Bottles, crates, windows and thin ice break. Nobody replaces them.
+The roads have real potholes. You will feel them in a car.
+Steering wheels are now the size of steering wheels.
