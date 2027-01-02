@@ -1,4 +1,12 @@
 [de]
+0.50: Was du getan hast
+Jede Tat hat jetzt ihren Preis. Die Miliz liest dir die Akte vor: bezahlen, Schnee schippen oder sitzen. Deine Akte steht im Rucksack beim Pass.
+Gesucht wirst du nur, wenn dich jemand gesehen hat. Dann fahren mehr Streifen.
+Die Leute reden über das, was du anstellst. Der Lautsprecher auch.
+Wer zu viel in der Akte hat, bekommt nachts um vier Besuch. Tamer und Piston hören so was vorher.
+Stammkunden bekommen Ware zurückgelegt, dürfen anschreiben und hören mehr. Schulden solltest du bezahlen.
+Doktor Weiss hat eine Frage an dich. Du kannst auch Nein sagen.
+Die Leute gehen einkaufen, schrauben an ihren Autos und räumen Schnee, den es morgen wieder gibt.
 0.49: Selber machen
 Angel bauen, Loch ins Eis hacken, warten. Im See beißt es. Im Fluss in der Stadt beißt eher was anderes.
 Am Feuer oder zu Hause am Ofen kannst du kochen. Suppe hält länger warm als Wodka.
@@ -6,6 +14,14 @@ Neu im Rucksack: Basteln. Angel, Köder, Fackel, Verband, Dietrich, Bogen und Pf
 Den Bogen gibt es auch bei Tamer. Er ist leise, und Pfeile kann man wieder aufheben.
 Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche hatten noch einen Hausschlüssel.
 [ru]
+0.50: что ты натворил
+У каждого дела теперь своя цена. Милиция читает тебе протокол: платить, чистить снег или сидеть. Твоё дело лежит в рюкзаке, рядом с паспортом.
+Ищут тебя, только если кто-то видел. Тогда и патрулей больше.
+Люди обсуждают то, что ты делаешь. Громкоговоритель тоже.
+Накопил слишком много, жди гостей в четыре утра. Тамер и Пистон узнают о таком заранее.
+Постоянным покупателям откладывают товар, дают в долг и рассказывают больше. Долги лучше отдавать.
+У доктора Вайса к тебе вопрос. Можно и отказаться.
+Люди ходят за покупками, чинят машины и чистят снег, который завтра выпадет опять.
 0.49: своими руками
 Сделай удочку, проруби лунку, жди. В озере клюёт. В городской реке клюёт кое-что другое.
 На костре или дома на печке можно готовить. Суп греет дольше водки.
@@ -13,6 +29,14 @@ Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche 
 Лук есть и у Тамера. Он тихий, а стрелы можно подобрать.
 У мёртвых теперь правда смотришь в карманы. Каждый сначала закрыт. У некоторых остался ключ от дома.
 [en]
+0.50: what you've done
+Every deed now has its price. The militia read you your file: pay, shovel snow or sit it out. Your file is in the backpack, next to the passport.
+You're only wanted if somebody saw you. Then there are more patrols.
+People talk about what you get up to. So does the loudspeaker.
+Too much in your file and you'll have visitors at four in the morning. Tamer and Piston hear about such things in advance.
+Regulars get goods put aside, can buy on credit and hear more. Do pay your debts.
+Doctor Weiss has a question for you. You can also say no.
+People go shopping, tinker with their cars and clear snow that will be back tomorrow.
 0.49: do it yourself
 Build a rod, chop a hole in the ice, wait. In the lake they bite. In the river in town, something else does.
 You can cook at a fire or on the stove at home. Soup keeps you warm longer than vodka.
