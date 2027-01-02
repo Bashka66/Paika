@@ -1,21 +1,21 @@
 [de]
-0.48: Draußen ist es kalt
-Ohne Mütze, Jacke und Stiefel kommst du nicht mehr weit. Nass schon gar nicht.
-Du kannst Bäume fällen, Holz hacken und überall Feuer machen. Das Feuerzeug braucht Benzin.
-Im Wald gibt es Hasen, Füchse, Rehe und nachts Wölfe. Schlingen gehen auch.
-Felle kannst du verkaufen. Oder Sawelij in Krajnij näht dir was daraus. Er will Wodka.
-Aus 0.47: Es gibt genau 60000 Marken, 15 Läden und einen Ruf, den man verlieren kann.
+0.49: Selber machen
+Angel bauen, Loch ins Eis hacken, warten. Im See beißt es. Im Fluss in der Stadt beißt eher was anderes.
+Am Feuer oder zu Hause am Ofen kannst du kochen. Suppe hält länger warm als Wodka.
+Neu im Rucksack: Basteln. Angel, Köder, Fackel, Verband, Dietrich, Bogen und Pfeile.
+Den Bogen gibt es auch bei Tamer. Er ist leise, und Pfeile kann man wieder aufheben.
+Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche hatten noch einen Hausschlüssel.
 [ru]
-0.48: на улице холодно
-Без шапки, куртки и валенок далеко не уйдёшь. Мокрым тем более.
-Можно валить деревья, колоть дрова и разводить костёр где угодно. Зажигалке нужен бензин.
-В лесу зайцы, лисы, косули, а ночью волки. Петли тоже работают.
-Шкурки можно продать. Или Савелий в Крайнем что-нибудь сошьёт. Берёт водкой.
-Из 0.47: марок ровно 60000, есть 15 магазинов и репутация, которую можно потерять.
+0.49: своими руками
+Сделай удочку, проруби лунку, жди. В озере клюёт. В городской реке клюёт кое-что другое.
+На костре или дома на печке можно готовить. Суп греет дольше водки.
+Новое в рюкзаке: «Мастерить». Удочка, наживка, факел, бинт, отмычка, лук и стрелы.
+Лук есть и у Тамера. Он тихий, а стрелы можно подобрать.
+У мёртвых теперь правда смотришь в карманы. Каждый сначала закрыт. У некоторых остался ключ от дома.
 [en]
-0.48: it's cold outside
-Without a hat, jacket and boots you won't get far any more. Wet, even less.
-You can fell trees, chop wood and make a fire anywhere. The lighter needs fluid.
-There are hares, foxes and deer in the forest, and wolves at night. Snares work too.
-You can sell the furs. Or Savely in Krainy makes something out of them. He wants vodka.
-From 0.47: exactly 60000 marks, 15 shops and a reputation you can lose.
+0.49: do it yourself
+Build a rod, chop a hole in the ice, wait. In the lake they bite. In the river in town, something else does.
+You can cook at a fire or on the stove at home. Soup keeps you warm longer than vodka.
+New in the backpack: Craft. Rod, bait, torch, bandage, lockpick, bow and arrows.
+Tamer has a bow too. It's quiet, and you can pick the arrows up again.
+With the dead you now really look through the pockets. Each one starts closed. Some still had a house key.
