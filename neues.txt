@@ -1,21 +1,21 @@
 [de]
-0.47: Das Geld ist gezählt
-Es gibt jetzt genau 60000 Marken. Wenn du eine hast, hat sie ein anderer nicht.
-Preise hängen davon ab, was in der Stadt noch da ist. Ljuda hat den Aushang.
-15 Läden: Haushaltswaren, Apotheke, An- und Verkauf, Lebensmittel. Brot hat nur Ljuda.
-Waffen und Patronen gibt es nur noch bei Tamer und Piston. Wenige, und nicht für jeden.
-Händler und Viertel merken sich, was du tust. Das Gute auch, aber langsamer.
+0.48: Draußen ist es kalt
+Ohne Mütze, Jacke und Stiefel kommst du nicht mehr weit. Nass schon gar nicht.
+Du kannst Bäume fällen, Holz hacken und überall Feuer machen. Das Feuerzeug braucht Benzin.
+Im Wald gibt es Hasen, Füchse, Rehe und nachts Wölfe. Schlingen gehen auch.
+Felle kannst du verkaufen. Oder Sawelij in Krajnij näht dir was daraus. Er will Wodka.
+Aus 0.47: Es gibt genau 60000 Marken, 15 Läden und einen Ruf, den man verlieren kann.
 [ru]
-0.47: деньги посчитаны
-Марок теперь ровно 60000. Если одна у тебя, значит, у другого её нет.
-Цены зависят от того, что в городе ещё осталось. Листок висит у Люды.
-15 магазинов: хозтовары, аптека, купля-продажа, продукты. Хлеб только у Люды.
-Оружие и патроны остались только у Тамера и Пистона. Мало, и не для каждого.
-Торговцы и районы помнят, что ты делаешь. Хорошее тоже, но медленнее.
+0.48: на улице холодно
+Без шапки, куртки и валенок далеко не уйдёшь. Мокрым тем более.
+Можно валить деревья, колоть дрова и разводить костёр где угодно. Зажигалке нужен бензин.
+В лесу зайцы, лисы, косули, а ночью волки. Петли тоже работают.
+Шкурки можно продать. Или Савелий в Крайнем что-нибудь сошьёт. Берёт водкой.
+Из 0.47: марок ровно 60000, есть 15 магазинов и репутация, которую можно потерять.
 [en]
-0.47: the money has been counted
-There are now exactly 60000 marks. If you have one, somebody else doesn't.
-Prices depend on what is left in town. Lyuda has the list.
-15 shops: hardware, pharmacy, second-hand, food. Only Lyuda has bread.
-Weapons and cartridges are only sold by Tamer and Piston now. Few, and not to everyone.
-Traders and districts remember what you do. The good things too, just slower.
+0.48: it's cold outside
+Without a hat, jacket and boots you won't get far any more. Wet, even less.
+You can fell trees, chop wood and make a fire anywhere. The lighter needs fluid.
+There are hares, foxes and deer in the forest, and wolves at night. Snares work too.
+You can sell the furs. Or Savely in Krainy makes something out of them. He wants vodka.
+From 0.47: exactly 60000 marks, 15 shops and a reputation you can lose.
