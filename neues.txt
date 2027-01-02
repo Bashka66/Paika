@@ -1,4 +1,10 @@
 [de]
+0.53: Andere Stimmen, andere Worte
+Alle Hauptfiguren haben eine neue, eigene Stimme. Rund 800 Sätze sind neu aufgenommen.
+Die Gespräche sind neu geschrieben. Die Leute brechen ab, weichen aus und reden über Schuhe statt über sich.
+Simon kommt jetzt aus Dortmund. Sein Russisch ist danach. Vana ist Serbin und Romni.
+Auch Bücher, Zettel, Briefe, Ansagen, Fernsehen, Aufträge und Gegenstände sind neu geschrieben, in allen drei Sprachen.
+Die Gopniks haben noch ihre alten Aufnahmen. Die kommen später dran.
 0.52: Weniger Ruckeln, weniger Last
 Vor dem Start lädt das Spiel jetzt alles auf einmal. Das dauert etwas, dafür stockt es unterwegs nicht mehr dauernd.
 Jeder in der Stadt hat weiter seinen Tag. Gezeichnet wird er erst, wenn du in der Nähe bist.
@@ -28,6 +34,12 @@ Neu im Rucksack: Basteln. Angel, Köder, Fackel, Verband, Dietrich, Bogen und Pf
 Den Bogen gibt es auch bei Tamer. Er ist leise, und Pfeile kann man wieder aufheben.
 Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche hatten noch einen Hausschlüssel.
 [ru]
+0.53: другие голоса, другие слова
+У всех главных героев новый голос, у каждого свой. Записано заново около 800 реплик.
+Разговоры переписаны. Люди не договаривают, уходят от ответа и говорят про ботинки, а не про себя.
+Симон теперь из Дортмунда. Русский у него соответствующий. Вана сербка и цыганка.
+Книги, записки, письма, объявления, телевизор, задания и вещи тоже переписаны, на всех трёх языках.
+У гопников пока старые записи. До них дойдёт позже.
 0.52: меньше рывков, меньше нагрузки
 Перед стартом игра теперь загружает всё сразу. Это занимает время, зато в дороге почти не дёргается.
 У каждого в городе по-прежнему свой день. Рисуют его, только когда ты рядом.
@@ -57,6 +69,12 @@ Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche 
 Лук есть и у Тамера. Он тихий, а стрелы можно подобрать.
 У мёртвых теперь правда смотришь в карманы. Каждый сначала закрыт. У некоторых остался ключ от дома.
 [en]
+0.53: different voices, different words
+Every main character has a new voice of their own. Around 800 lines have been recorded again.
+The conversations have been rewritten. People trail off, dodge the question and talk about shoes instead of themselves.
+Simon is from Dortmund now. His Russian sounds like it. Vana is Serbian and Romani.
+Books, notes, letters, announcements, television, jobs and items have been rewritten too, in all three languages.
+The gopniks still have their old recordings. They're next.
 0.52: less stutter, less strain
 The game now loads everything before it starts. That takes a while, but it no longer keeps catching its breath on the way.
 Everyone in town still has their own day. They're only drawn once you're near.

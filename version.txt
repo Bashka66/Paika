@@ -1,10 +1,10 @@
-spiel=0.52
-programm=3
+spiel=0.53
+programm=4
 launcher=2
 launcher_ru=2
 starter=1
 starter_sha=4791c3e16ff5c0d9ac838e356cf81ac23cd65c394ae7b4a6685bc895a8094a47
-spiel_sha=49a8c395fcde4c6cefb55698f39e631d63e195c12005ed6db55f572b2bbd1cec
-programm_sha=dfb2ad971963b0aa39d86c20529fedbae24243d5f1353f91729ab76dae4d2df8
-spiel_mb=89
-programm_mb=101
+spiel_sha=e7a260d4fdce87bb3247ec41db984cba967246e0a53fe7cc4a8189b724f81e29
+programm_sha=aa64154765f65dfc64d49876187ebf6a2f5e2bb90597acc11f2f07c82b984c04
+spiel_mb=79
+programm_mb=102
