@@ -1,4 +1,11 @@
 [de]
+0.52: Weniger Ruckeln, weniger Last
+Vor dem Start lädt das Spiel jetzt alles auf einmal. Das dauert etwas, dafür stockt es unterwegs nicht mehr dauernd.
+Jeder in der Stadt hat weiter seinen Tag. Gezeichnet wird er erst, wenn du in der Nähe bist.
+Wer weit weg ist, wird gröber gerechnet.
+Die Bilder je Sekunde sind begrenzt, ab Werk auf 60. Im Menü und im Hintergrund hat die Grafikkarte fast frei. Ändern kannst du das unter Einstellungen, "Bilder".
+Neu unter Einstellungen: "Grafik über". Stürzt der Grafiktreiber ab, stell dort auf DirectX 11. Das Spiel startet dann neu.
+Plakate stecken nicht mehr in der Wand und hängen nicht mehr in der Luft.
 0.51: Eigene vier Wände
 Eine leere Garage kannst du jetzt behalten. Schloss, Ofen, Werkbank, Regal und Liege baust du selbst.
 Im Holzfällerlager steht eine Hütte mit Loch im Dach. Wer sie flickt, hat es im Wald warm und kann Fisch räuchern.
@@ -21,6 +28,13 @@ Neu im Rucksack: Basteln. Angel, Köder, Fackel, Verband, Dietrich, Bogen und Pf
 Den Bogen gibt es auch bei Tamer. Er ist leise, und Pfeile kann man wieder aufheben.
 Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche hatten noch einen Hausschlüssel.
 [ru]
+0.52: меньше рывков, меньше нагрузки
+Перед стартом игра теперь загружает всё сразу. Это занимает время, зато в дороге почти не дёргается.
+У каждого в городе по-прежнему свой день. Рисуют его, только когда ты рядом.
+Кто далеко, того считают грубее.
+Число кадров в секунду ограничено, по умолчанию 60. В меню и в фоне видеокарта почти отдыхает. Меняется в настройках, пункт «Кадры».
+Новое в настройках: «Графика через». Если падает драйвер видеокарты, поставь там DirectX 11. Игра перезапустится.
+Плакаты больше не торчат из стен и не висят в воздухе.
 0.51: свои четыре стены
 Пустой гараж теперь можно оставить себе. Замок, печку, верстак, полки и лежанку делаешь сам.
 В лагере лесорубов стоит избушка с дырой в крыше. Залатаешь, и в лесу будет тепло, а рыбу можно коптить.
@@ -43,6 +57,13 @@ Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche 
 Лук есть и у Тамера. Он тихий, а стрелы можно подобрать.
 У мёртвых теперь правда смотришь в карманы. Каждый сначала закрыт. У некоторых остался ключ от дома.
 [en]
+0.52: less stutter, less strain
+The game now loads everything before it starts. That takes a while, but it no longer keeps catching its breath on the way.
+Everyone in town still has their own day. They're only drawn once you're near.
+Whoever is far away is worked out more roughly.
+Frames per second are capped, at 60 to begin with. In the menu and in the background the graphics card gets a rest. Change it in the settings under "Frame rate".
+New in the settings: "Graphics via". If your graphics driver crashes, switch it to DirectX 11. The game then restarts.
+Posters no longer stick out of walls or hang in mid-air.
 0.51: four walls of your own
 You can now keep an empty garage. Lock, stove, workbench, shelves and bunk you build yourself.
 There's a hut with a hole in its roof at the logging camp. Patch it up and you'll be warm in the forest and can smoke fish.
