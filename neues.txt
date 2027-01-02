@@ -1,4 +1,11 @@
 [de]
+0.51: Eigene vier Wände
+Eine leere Garage kannst du jetzt behalten. Schloss, Ofen, Werkbank, Regal und Liege baust du selbst.
+Im Holzfällerlager steht eine Hütte mit Loch im Dach. Wer sie flickt, hat es im Wald warm und kann Fisch räuchern.
+Zu Hause: Tür verstärken, Fenster abdichten, eine Diele lösen. Was unter der Diele liegt, findet keiner.
+Nägel und Schlösser gibt es bei den Haushaltswaren, Blech bei Piston und in fremden Garagen.
+Nachts wird jetzt geklaut. Auch bei dir.
+Die Alte im Wald kannte deine Mutter. Sie erzählt dir die Hälfte.
 0.50: Was du getan hast
 Jede Tat hat jetzt ihren Preis. Die Miliz liest dir die Akte vor: bezahlen, Schnee schippen oder sitzen. Deine Akte steht im Rucksack beim Pass.
 Gesucht wirst du nur, wenn dich jemand gesehen hat. Dann fahren mehr Streifen.
@@ -14,6 +21,13 @@ Neu im Rucksack: Basteln. Angel, Köder, Fackel, Verband, Dietrich, Bogen und Pf
 Den Bogen gibt es auch bei Tamer. Er ist leise, und Pfeile kann man wieder aufheben.
 Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche hatten noch einen Hausschlüssel.
 [ru]
+0.51: свои четыре стены
+Пустой гараж теперь можно оставить себе. Замок, печку, верстак, полки и лежанку делаешь сам.
+В лагере лесорубов стоит избушка с дырой в крыше. Залатаешь, и в лесу будет тепло, а рыбу можно коптить.
+Дома: укрепить дверь, заклеить окна, поднять половицу. Что лежит под ней, никто не найдёт.
+Гвозди и замки продают в хозтоварах, железо есть у Пистона и в чужих гаражах.
+По ночам теперь воруют. И у тебя тоже.
+Старуха в лесу знала твою маму. Расскажет половину.
 0.50: что ты натворил
 У каждого дела теперь своя цена. Милиция читает тебе протокол: платить, чистить снег или сидеть. Твоё дело лежит в рюкзаке, рядом с паспортом.
 Ищут тебя, только если кто-то видел. Тогда и патрулей больше.
@@ -29,6 +43,13 @@ Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche 
 Лук есть и у Тамера. Он тихий, а стрелы можно подобрать.
 У мёртвых теперь правда смотришь в карманы. Каждый сначала закрыт. У некоторых остался ключ от дома.
 [en]
+0.51: four walls of your own
+You can now keep an empty garage. Lock, stove, workbench, shelves and bunk you build yourself.
+There's a hut with a hole in its roof at the logging camp. Patch it up and you'll be warm in the forest and can smoke fish.
+At home: reinforce the door, seal the windows, loosen a floorboard. Nobody finds what's under it.
+Nails and locks are sold at the hardware shops, sheet metal at Piston's and in other people's garages.
+Things get stolen at night now. From you too.
+The old woman in the forest knew your mother. She'll tell you half.
 0.50: what you've done
 Every deed now has its price. The militia read you your file: pay, shovel snow or sit it out. Your file is in the backpack, next to the passport.
 You're only wanted if somebody saw you. Then there are more patrols.
