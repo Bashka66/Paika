@@ -1,4 +1,9 @@
 [de]
+0.54: Glebs Soldatenbuch
+Neue Taste J: das alte Soldatenbuch. Orte, an denen du warst, mit Foto und Notiz. Leute, die du getroffen hast, mit Polaroid.
+Redest du mit jemandem aus der Stadt, klebt danach ein Bild von genau diesem Moment im Buch.
+Manche Notizen gehen später weiter, wenn du mehr weißt.
+Gleb und Senja sagen jetzt etwas, wenn sie im Wald einen Ort finden. Auch an der Kirche, am Friedhof und bei Schacht 7.
 0.53: Andere Stimmen, andere Worte
 Alle Hauptfiguren haben eine neue, eigene Stimme. Rund 800 Sätze sind neu aufgenommen.
 Die Gespräche sind neu geschrieben. Die Leute brechen ab, weichen aus und reden über Schuhe statt über sich.
@@ -34,6 +39,11 @@ Neu im Rucksack: Basteln. Angel, Köder, Fackel, Verband, Dietrich, Bogen und Pf
 Den Bogen gibt es auch bei Tamer. Er ist leise, und Pfeile kann man wieder aufheben.
 Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche hatten noch einen Hausschlüssel.
 [ru]
+0.54: книжка Глеба
+Новая клавиша J: старая солдатская книжка. Места, где ты был, с фотографией и записью. Люди, которых встретил, с полароидом.
+Поговоришь с кем-нибудь в городе, и в книжке останется снимок этой самой минуты.
+Некоторые записи потом продолжаются, когда узнаёшь больше.
+Глеб и Сенька теперь говорят, когда находят место в лесу. И у церкви, и на кладбище, и у седьмой.
 0.53: другие голоса, другие слова
 У всех главных героев новый голос, у каждого свой. Записано заново около 800 реплик.
 Разговоры переписаны. Люди не договаривают, уходят от ответа и говорят про ботинки, а не про себя.
@@ -69,6 +79,11 @@ Bei Toten guckst du jetzt wirklich in die Taschen. Jede ist erst mal zu. Manche 
 Лук есть и у Тамера. Он тихий, а стрелы можно подобрать.
 У мёртвых теперь правда смотришь в карманы. Каждый сначала закрыт. У некоторых остался ключ от дома.
 [en]
+0.54: Gleb's army notebook
+New key J: the old army notebook. Places you've been, with a photo and a note. People you've met, with a Polaroid.
+Talk to somebody in town and a picture of that very moment ends up in the book.
+Some notes carry on later, once you know more.
+Gleb and Senya now say something when they find a place in the forest. At the church, the cemetery and Pit 7, too.
 0.53: different voices, different words
 Every main character has a new voice of their own. Around 800 lines have been recorded again.
 The conversations have been rewritten. People trail off, dodge the question and talk about shoes instead of themselves.
